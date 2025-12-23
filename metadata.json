@@ -1,0 +1,7 @@
+{
+  "name": "Copy of GCC Wealth Pro 2025",
+  "description": "The ultimate financial suite for GCC pension and finance management, featuring AI-powered advisory.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
